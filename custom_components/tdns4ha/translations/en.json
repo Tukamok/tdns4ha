@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Technitium DNS Server",
+        "description": "Set up a Technitium DNS server connection.",
+        "data": {
+          "name": "Name",
+          "host": "Host",
+          "port": "Port",
+          "api_key": "API Key",
+          "protocol": "Protocol",
+          "validate_cert": "Validate SSL Certificate"
+        }
+      }
+    }
+  }
+}
